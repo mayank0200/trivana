@@ -1,0 +1,5 @@
+-r requirements.txt
+psycopg[binary]>=3.2.3
+redis>=5.2.0
+geoalchemy2>=0.16.0
+gunicorn>=23.0.0

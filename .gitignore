@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+.pnp/
+__pycache__/
+*.py[cod]
+backend/.venv/
+.venv/
+venv/
+
+# Next.js / Build
+frontend/.next/
+frontend/out/
+frontend/dist/
+build/
+dist/
+
+# Databases & Local State
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/trivana.db
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+frontend/.env.local
+backend/.env
+
+# Testing & Logs
+.pytest_cache/
+.coverage
+htmlcov/
+playwright-report/
+test-results/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
