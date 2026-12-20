@@ -14,4 +14,11 @@ if str(ROOT) not in sys.path:
 if not os.environ.get("DATABASE_URL"):
     os.environ["DATABASE_URL"] = "sqlite:////tmp/trivana.db"
 
+from app.db.init_db import init_db  # noqa: E402
 from app.main import app  # noqa: E402, F401
+
+# Ensure tables and demo seed exist even if serverless adapter skips lifespan hooks.
+try:
+    init_db()
+except Exception:
+    pass
